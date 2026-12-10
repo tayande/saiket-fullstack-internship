@@ -1,0 +1,489 @@
+/* =========================================================
+   1. THEME VARIABLES (light mode = default)
+   ========================================================= */
+:root {
+    --gold: #c9a227;             /* brand accent */
+    --gold-dark: #a8861c;        /* gold for hover */
+    --bg: #ffffff;               /* page background */
+    --bg-alt: #f7f5f0;           /* alternate section background (warm off-white) */
+    --text: #1a1a1a;             /* main text */
+    --text-muted: #6c757d;       /* softer text */
+    --card-bg: #ffffff;          /* cards */
+    --border: #ece6da;           /* light borders */
+    --nav-bg: rgba(255, 255, 255, 0.96);
+    --btn-bg: #111111;           /* Add to Cart button */
+    --btn-text: #ffffff;
+}
+
+/* =========================================================
+   2. DARK MODE: same variables, new values
+   ========================================================= */
+body.dark-mode {
+    --bg: #0f0f0f;
+    --bg-alt: #181818;
+    --text: #f2f2f2;
+    --text-muted: #b0b0b0;
+    --card-bg: #1c1c1c;
+    --border: #2c2c2c;
+    --nav-bg: rgba(15, 15, 15, 0.96);
+    --btn-bg: #f2f2f2;
+    --btn-text: #111111;
+}
+
+/* =========================================================
+   3. GENERAL
+   ========================================================= */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;    /* stop the fixed navbar covering section titles */
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Gold helper classes (used in the HTML) */
+.text-gold {
+    color: var(--gold) !important;
+}
+
+.bg-gold {
+    background-color: var(--gold) !important;
+    color: #111111;
+}
+
+/* =========================================================
+   4. BUTTONS
+   ========================================================= */
+.btn-gold {
+    background-color: var(--gold);
+    color: #111111;
+    border: 2px solid var(--gold);
+    font-weight: 600;
+    border-radius: 0;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-dark);
+    border-color: var(--gold-dark);
+    color: #111111;
+    transform: translateY(-2px);
+}
+
+.btn-outline-light {
+    border-radius: 0;
+    font-weight: 600;
+}
+
+/* =========================================================
+   5. NAVBAR
+   ========================================================= */
+.navbar {
+    background-color: var(--nav-bg);
+    backdrop-filter: blur(6px);
+}
+
+.navbar-brand {
+    color: var(--text);
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 1.4rem;
+}
+
+.navbar-brand:hover {
+    color: var(--text);
+}
+
+.nav-link {
+    color: var(--text);
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--gold);
+}
+
+.cart-link {
+    color: var(--text);
+    font-size: 1.4rem;
+}
+
+.cart-link:hover {
+    color: var(--gold);
+}
+
+.cart-link .badge {
+    font-size: 0.65rem;
+}
+
+.theme-toggle {
+    color: var(--text);
+    font-size: 1.2rem;
+    border: none;
+}
+
+.theme-toggle:hover {
+    color: var(--gold);
+}
+
+/* Make the dark hamburger icon white in dark mode */
+body.dark-mode .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+body.dark-mode .navbar-toggler {
+    border-color: var(--border);
+}
+
+/* =========================================================
+   6. HERO (background photo + dark overlay)
+   ========================================================= */
+.hero {
+    min-height: 100vh;
+    padding-top: 100px;
+    padding-bottom: 60px;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url("images/hero.jpg") center / cover;
+    background-color: #1a1a1a;   /* after the shorthand: shows if the photo is missing */
+}
+
+.hero-tag {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    max-width: 540px;
+    margin-bottom: 30px;
+    color: #e6e6e6;
+}
+
+/* =========================================================
+   7. SECTIONS
+   ========================================================= */
+.section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.section-alt {
+    background-color: var(--bg-alt);
+}
+
+.section-title {
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* Short gold line under each section title */
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold);
+    margin: 12px auto 40px;
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+    margin-top: -25px;
+    margin-bottom: 30px;
+}
+
+/* =========================================================
+   8. FILTER BUTTONS
+   ========================================================= */
+.filter-btn {
+    border: 1px solid var(--text);
+    color: var(--text);
+    border-radius: 0;
+    padding: 6px 22px;
+    font-weight: 500;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+}
+
+/* =========================================================
+   9. PRODUCT CARDS
+   ========================================================= */
+.product-card {
+    background-color: var(--card-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 0;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* The image box is the anchor for the sale badge */
+.product-img-box {
+    position: relative;
+    overflow: hidden;            /* keep the zoomed image inside the box */
+    background-color: var(--bg-alt);
+}
+
+.product-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;         /* every product image is the same portrait shape */
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);      /* zoom on hover */
+}
+
+.sale-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;                  /* stay above the image */
+    border-radius: 0;
+    font-size: 0.75rem;
+    padding: 6px 10px;
+}
+
+.product-name {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.product-price {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: var(--text-muted);
+    font-weight: 400;
+    font-size: 0.9rem;
+    margin-left: 6px;
+}
+
+.add-to-cart {
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    border: none;
+    border-radius: 0;
+    font-weight: 600;
+    padding: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: var(--gold);
+    color: #111111;
+}
+
+/* =========================================================
+   10. BENEFITS
+   ========================================================= */
+.benefit-box {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    padding: 30px 20px;
+    transition: transform 0.3s;
+}
+
+.benefit-box:hover {
+    transform: translateY(-5px);
+}
+
+.benefit-icon {
+    font-size: 2.5rem;
+    color: var(--gold);
+}
+
+.benefit-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.benefit-text {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   11. TESTIMONIALS
+   ========================================================= */
+.review-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    padding: 30px;
+}
+
+.stars {
+    color: var(--gold);
+}
+
+.review-text {
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+/* Round circle with the customer's initials */
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--gold);
+    color: #111111;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reviewer-name {
+    font-weight: 600;
+}
+
+.reviewer-city {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+/* =========================================================
+   12. NEWSLETTER (always dark, in both themes)
+   ========================================================= */
+.newsletter {
+    background-color: #111111;
+}
+
+.newsletter .section-title::after {
+    margin-bottom: 25px;
+}
+
+.newsletter .form-control,
+.newsletter .btn-gold {
+    border-radius: 0;
+}
+
+.newsletter .form-control.is-invalid {
+    border-color: #ffc107;
+}
+
+/* =========================================================
+   13. FOOTER (always dark)
+   ========================================================= */
+.footer {
+    background-color: #0b0b0b;
+    color: #bbbbbb;
+}
+
+.footer a {
+    color: #bbbbbb;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.footer-brand {
+    color: #ffffff !important;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 1.4rem;
+}
+
+.footer-heading {
+    color: var(--gold);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.social-links a {
+    font-size: 1.3rem;
+}
+
+.footer-line {
+    border-color: #333333;
+    opacity: 1;
+    margin: 30px 0 20px;
+}
+
+/* =========================================================
+   14. TOAST in dark mode
+   ========================================================= */
+body.dark-mode .toast,
+body.dark-mode .toast-header {
+    background-color: var(--card-bg);
+    color: var(--text);
+}
+
+body.dark-mode .toast .btn-close {
+    filter: invert(1);
+}
+
+/* =========================================================
+   15. RESPONSIVE ADJUSTMENTS (phones)
+   ========================================================= */
+@media (max-width: 767px) {
+    .hero-title {
+        font-size: 2.6rem;
+    }
+
+    .hero-text {
+        font-size: 1rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .section {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .benefit-box {
+        padding: 20px 12px;
+    }
+}

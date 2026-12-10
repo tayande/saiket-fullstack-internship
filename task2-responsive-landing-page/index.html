@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prime Wears – quality fashion for men and women, delivered across Nigeria">
+    <title>Prime Wears | Fashion for Everyone</title>
+
+    <!-- Google Font: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- My CSS (last, so it can override Bootstrap) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="#home">PRIME<span class="text-gold">WEARS</span></a>
+
+                <!-- Cart + theme toggle + hamburger stay visible on phones -->
+                <div class="d-flex align-items-center gap-3 order-lg-3">
+                    <!-- Cart icon with count badge -->
+                    <a href="#shop" class="cart-link position-relative" aria-label="Shopping cart">
+                        <i class="bi bi-bag"></i>
+                        <span id="cartCount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-gold">0</span>
+                    </a>
+
+                    <!-- Theme toggle -->
+                    <button id="themeToggle" class="btn theme-toggle p-0" type="button" aria-label="Toggle dark mode">
+                        <i class="bi bi-moon-fill"></i>
+                    </button>
+
+                    <!-- Hamburger -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#mainMenu" aria-controls="mainMenu"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <!-- Links -->
+                <div class="collapse navbar-collapse order-lg-2" id="mainMenu">
+                    <ul class="navbar-nav mx-auto gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#benefits">Why Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section id="home" class="hero d-flex align-items-center text-white">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7 text-center text-lg-start">
+                        <span class="hero-tag">New Season Collection</span>
+                        <h1 class="hero-title">Dress Bold.<br>Live <span class="text-gold">Prime.</span></h1>
+                        <p class="hero-text">
+                            Quality fashion for men and women, delivered to your doorstep anywhere in Nigeria.
+                            Enjoy up to <strong>30% off</strong> this season.
+                        </p>
+                        <div class="d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap">
+                            <a href="#shop" class="btn btn-gold btn-lg">Shop Now</a>
+                            <a href="#benefits" class="btn btn-outline-light btn-lg">Why Prime Wears</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SHOP / PRODUCTS ================= -->
+        <section id="shop" class="section">
+            <div class="container">
+                <h2 class="section-title text-center">Featured Products</h2>
+                <p class="section-subtitle text-center">Handpicked styles for every occasion</p>
+
+                <!-- Category filter buttons (toggle feature) -->
+                <div class="d-flex justify-content-center flex-wrap gap-2 mb-5">
+                    <button class="btn filter-btn active" data-filter="all">All</button>
+                    <button class="btn filter-btn" data-filter="men">Men</button>
+                    <button class="btn filter-btn" data-filter="women">Women</button>
+                    <button class="btn filter-btn" data-filter="accessories">Accessories</button>
+                </div>
+
+                <!-- Product grid: 1 per row (small phone), 2 (large phone/tablet), 4 (laptop) -->
+                <div class="row g-4">
+
+                    <!-- Product 1 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="men">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <span class="sale-badge badge bg-danger">-20%</span>
+                                <img src="images/men-shirt.jpg" class="product-img" alt="Men's casual shirt">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Classic Casual Shirt</h3>
+                                <p class="product-price">
+                                    ₦12,000 <span class="old-price">₦15,000</span>
+                                </p>
+                                <button class="btn add-to-cart mt-auto" data-name="Classic Casual Shirt" data-price="12000">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="men">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <span class="sale-badge badge bg-gold">New</span>
+                                <img src="images/men-jacket.jpg" class="product-img" alt="Men's jacket">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Urban Denim Jacket</h3>
+                                <p class="product-price">₦28,500</p>
+                                <button class="btn add-to-cart mt-auto" data-name="Urban Denim Jacket" data-price="28500">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="men">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <img src="images/men-trousers.jpg" class="product-img" alt="Men's chino trousers">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Slim Fit Chinos</h3>
+                                <p class="product-price">₦14,000</p>
+                                <button class="btn add-to-cart mt-auto" data-name="Slim Fit Chinos" data-price="14000">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="women">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <span class="sale-badge badge bg-danger">-30%</span>
+                                <img src="images/women-dress.jpg" class="product-img" alt="Women's dress">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Elegant Evening Dress</h3>
+                                <p class="product-price">
+                                    ₦24,500 <span class="old-price">₦35,000</span>
+                                </p>
+                                <button class="btn add-to-cart mt-auto" data-name="Elegant Evening Dress" data-price="24500">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="women">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <img src="images/women-top.jpg" class="product-img" alt="Women's blouse">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Silk Blouse</h3>
+                                <p class="product-price">₦16,000</p>
+                                <button class="btn add-to-cart mt-auto" data-name="Silk Blouse" data-price="16000">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="women">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <span class="sale-badge badge bg-gold">New</span>
+                                <img src="images/women-skirt.jpg" class="product-img" alt="Women's skirt">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Pleated Midi Skirt</h3>
+                                <p class="product-price">₦13,500</p>
+                                <button class="btn add-to-cart mt-auto" data-name="Pleated Midi Skirt" data-price="13500">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="accessories">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <img src="images/accessory-bag.jpg" class="product-img" alt="Leather handbag">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Leather Handbag</h3>
+                                <p class="product-price">₦22,000</p>
+                                <button class="btn add-to-cart mt-auto" data-name="Leather Handbag" data-price="22000">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="col-12 col-sm-6 col-lg-3 product-item" data-category="accessories">
+                        <div class="card product-card h-100">
+                            <div class="product-img-box">
+                                <span class="sale-badge badge bg-danger">-15%</span>
+                                <img src="images/accessory-watch.jpg" class="product-img" alt="Wrist watch">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="product-name">Classic Wrist Watch</h3>
+                                <p class="product-price">
+                                    ₦34,000 <span class="old-price">₦40,000</span>
+                                </p>
+                                <button class="btn add-to-cart mt-auto" data-name="Classic Wrist Watch" data-price="34000">
+                                    <i class="bi bi-bag-plus"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= BENEFITS (trust signals) ================= -->
+        <section id="benefits" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title text-center">Why Shop With Us</h2>
+                <div class="row g-4 text-center">
+
+                    <div class="col-6 col-lg-3">
+                        <div class="benefit-box h-100">
+                            <i class="bi bi-truck benefit-icon"></i>
+                            <h3 class="benefit-title">Free Delivery</h3>
+                            <p class="benefit-text">On orders above ₦50,000 anywhere in Nigeria</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="benefit-box h-100">
+                            <i class="bi bi-shield-lock benefit-icon"></i>
+                            <h3 class="benefit-title">Secure Payment</h3>
+                            <p class="benefit-text">Pay safely with card, transfer or on delivery</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="benefit-box h-100">
+                            <i class="bi bi-arrow-repeat benefit-icon"></i>
+                            <h3 class="benefit-title">Easy Returns</h3>
+                            <p class="benefit-text">Return any item within 7 days, no stress</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="benefit-box h-100">
+                            <i class="bi bi-headset benefit-icon"></i>
+                            <h3 class="benefit-title">24/7 Support</h3>
+                            <p class="benefit-text">Our team is always here to help you</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TESTIMONIALS (social proof) ================= -->
+        <section id="reviews" class="section">
+            <div class="container">
+                <h2 class="section-title text-center">What Our Customers Say</h2>
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="review-card h-100">
+                            <div class="stars mb-3">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="review-text">"The quality of the dress was even better than the pictures. Delivery to Makurdi took just two days!"</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="avatar">AO</div>
+                                <div>
+                                    <p class="reviewer-name mb-0">Amaka O.</p>
+                                    <p class="reviewer-city mb-0">Makurdi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="review-card h-100">
+                            <div class="stars mb-3">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                            </div>
+                            <p class="review-text">"I ordered a jacket and chinos for work. Perfect fit, and returning a size was very easy."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="avatar">TB</div>
+                                <div>
+                                    <p class="reviewer-name mb-0">Tunde B.</p>
+                                    <p class="reviewer-city mb-0">Lagos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-12 col-lg-4">
+                        <div class="review-card h-100">
+                            <div class="stars mb-3">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="review-text">"Stylish pieces at fair prices. The customer support team answered all my questions quickly."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="avatar">FM</div>
+                                <div>
+                                    <p class="reviewer-name mb-0">Fatima M.</p>
+                                    <p class="reviewer-city mb-0">Abuja</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= NEWSLETTER ================= -->
+        <section id="newsletter" class="section newsletter text-white">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7 text-center">
+                        <h2 class="section-title text-white">Join the Prime Club</h2>
+                        <p class="mb-4">Subscribe for early access to new collections and get <strong>10% off</strong> your first order.</p>
+
+                        <form id="newsletterForm" novalidate>
+                            <div class="input-group input-group-lg">
+                                <input type="email" id="newsletterEmail" class="form-control" placeholder="Enter your email address" aria-label="Email address">
+                                <button class="btn btn-gold" type="submit">Subscribe</button>
+                            </div>
+                            <!-- Error and success messages (hidden until needed) -->
+                            <p id="newsletterError" class="form-message text-warning d-none mt-2 mb-0">
+                                <i class="bi bi-exclamation-circle"></i> Please enter a valid email address.
+                            </p>
+                            <p id="newsletterSuccess" class="form-message text-gold d-none mt-2 mb-0">
+                                <i class="bi bi-check-circle"></i> Welcome to the Prime Club! Check your inbox for your discount.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4 text-center text-md-start">
+                    <a class="footer-brand" href="#home">PRIME<span class="text-gold">WEARS</span></a>
+                    <p class="mt-2 mb-0">Quality fashion for men and women, delivered across Nigeria.</p>
+                </div>
+                <div class="col-12 col-md-4 text-center">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#benefits">Why Us</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 text-center text-md-end">
+                    <h3 class="footer-heading">Follow Us</h3>
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3 social-links">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-line">
+            <p class="text-center mb-0 small">&copy; <span id="year"></span> Prime Wears. All rights reserved. Built by Terngu David Ayande.</p>
+        </div>
+    </footer>
+
+    <!-- ================= TOAST: "added to cart" pop-up ================= -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cartToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <i class="bi bi-bag-check-fill text-gold me-2"></i>
+                <strong class="me-auto">Prime Wears</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div id="toastMessage" class="toast-body">Item added to cart.</div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (navbar + toast) and my JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
