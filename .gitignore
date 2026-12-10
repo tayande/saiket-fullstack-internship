@@ -5,6 +5,9 @@
 .DS_Store
 Thumbs.db
 
+# Editor settings
+.vscode/
+
 # Node.js dependencies (Tasks 3-6)
 node_modules/
 
