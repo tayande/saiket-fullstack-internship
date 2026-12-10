@@ -6,29 +6,25 @@
 
 | Task | Project | Folder | Status |
 |------|---------|--------|--------|
-| 1 | Static Portfolio Website | [task1-portfolio-website](task1-portfolio-website/) | 🟡 Built – screenshots pending |
+| 1 | Static Portfolio Website | [task1-portfolio-website](task1-portfolio-website/) | ✅ Done |
 | 2 | Responsive E-commerce Landing Page (Prime Wears) | task2-responsive-landing-page | 🔜 Next |
 | 3 | React To-Do App | task3-react-todo-app | ⏳ Not started |
 | 4 | REST API (Node.js + Express) | task4-rest-api | ⏳ Not started |
 | 5 | Database Integration (PostgreSQL) | task5-database-integration | ⏳ Not started |
 | 6 | Full Stack User Management System | task6-user-management-system | ⏳ Not started |
 
-**Status key:** ✅ Done · 🟡 Built, finishing touches left · 🔜 Next · ⏳ Not started
+**Status key:** ✅ Done · 🔜 Next · ⏳ Not started
 
 ## Progress
 
-### Task 1 – Static Portfolio Website
+### Task 1 – Static Portfolio Website ✅
 
-Done:
 - Responsive portfolio page built with HTML, CSS, Bootstrap 5 and JavaScript
 - Hero section with profile photo, About, Skills and Projects sections
+- Project cards with screenshots of PaddyCredit, Prism, Groupie Tracker and ASCII Art Web
 - Contact form with JavaScript validation (name, email, subject, message)
 - Light/dark theme toggle remembered with `localStorage`
-- Task README written
-
-Still to do:
-- Add project screenshots to `task1-portfolio-website/images/`: `paddycredit.png`, `prism.png`, `groupie-tracker.png`
-- Add website screenshots to `task1-portfolio-website/screenshots/`: `desktop-light.png`, `desktop-dark.png`, `mobile.png`, `form-errors.png`, `form-success.png`
+- Task README with screenshots of the desktop, dark mode, mobile and form states
 
 ### Task 2 – Responsive E-commerce Landing Page
 
