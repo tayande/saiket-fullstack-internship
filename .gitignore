@@ -1,0 +1,12 @@
+# Windows download metadata files (appear when files are copied into WSL/Linux)
+*:Zone.Identifier
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Node.js dependencies (Tasks 3-6)
+node_modules/
+
+# Environment files with secrets (Tasks 5-6)
+.env
