@@ -1,68 +1,42 @@
-# Task 2: Responsive E-commerce Landing Page – Prime Wears
+# Task 2: Responsive E-commerce Landing Page — Prime Wears
 
-**Saiket Systems – Full Stack Development Internship**
+**Saiket Systems — Full Stack Development Internship**
 **Intern:** Terngu David Ayande
 
-A responsive landing page for **Prime Wears**, a fashion store selling clothing and accessories for men and women across Nigeria. It is built with HTML, CSS and Bootstrap, and made interactive with vanilla JavaScript (no libraries).
+Prime Wears is a responsive fashion-store landing page built with HTML, CSS, Bootstrap 5 and vanilla JavaScript. It uses a calm, editorial style and clothing photography featuring people wearing the outfits.
 
 ## Features
 
-- **Navbar** with a shopping-bag icon and live cart count, a light/dark theme toggle and a hamburger menu on small screens
-- **Hero banner** with a seasonal offer and a "Shop Now" call to action
-- **Featured products grid** (8 items) with prices, sale badges, crossed-out old prices and hover zoom
-- **Add to Cart**: each click increases the cart count, saves it with `localStorage` and shows a pop-up toast with the product name and price
-- **Category filter** (All, Men, Women, Accessories) that shows and hides products
-- **Why Shop With Us** section with trust signals (free delivery, secure payment, easy returns, support)
-- **Customer reviews** with star ratings
-- **Newsletter sign-up** with JavaScript email validation, error and success messages
-- **Light/dark mode** remembered between visits
-- **Fully responsive**: 1 product per row on small phones, 2 on large phones and tablets, 4 on laptops
+- Responsive navigation with a compact mobile menu
+- Editorial hero, eight featured products, store story, shopping benefits, customer reviews and newsletter form
+- Product category filters for men, women and accessories
+- Add-to-bag counter saved in `localStorage` with a Bootstrap toast confirmation
+- Light and dark themes, remembered between visits
+- Newsletter email validation with clear feedback; sign-up is a front-end demo and does not send or store email addresses
+- Responsive product cards: two columns on phones and four on wider screens
 
-## Technologies Used
+## Technologies
 
 | Technology | Purpose |
-|------------|---------|
-| HTML5 | Page structure with semantic tags |
-| CSS3 | Theme variables, dark mode, positioning, hover effects |
-| Bootstrap 5.3 | Grid layout, navbar, badges, input group, toast |
-| Bootstrap Icons | Cart, theme, benefit, star and social icons |
-| JavaScript | Cart counter, toast, category filter, newsletter validation, theme toggle |
+|---|---|
+| HTML5 | Semantic page structure |
+| CSS3 | Layout, responsive styling and theme colors |
+| Bootstrap 5.3 | Responsive grid, navigation and toast |
+| Bootstrap Icons | Interface icons |
+| Vanilla JavaScript | Cart counter, filters, theme toggle and form validation |
 
-## Project Structure
+## Project files
 
 ```
 task2-responsive-landing-page/
-├── index.html      # Page content and structure
-├── style.css       # Black, white and gold theme, dark mode, layout
-├── script.js       # Cart, filter, newsletter validation, theme toggle
-├── images/         # Hero banner and product photos
-├── screenshots/    # Screenshots of the finished page
+├── index.html
+├── style.css
+├── script.js
 └── README.md
 ```
 
-## How to Run
+## Run locally
 
-No installation is needed.
+Open `index.html` in a browser, or use VS Code Live Server. An internet connection is needed for Bootstrap, Bootstrap Icons, Google Fonts and the remotely hosted Unsplash photographs. The images do not need to be downloaded into the project.
 
-1. Download or clone this repository.
-2. Open the `task2-responsive-landing-page` folder.
-3. Open `index.html` in your browser (or right-click it in VS Code and choose **Open with Live Server**).
-
-An internet connection is needed to load Bootstrap, Bootstrap Icons and the Montserrat font.
-
-## Screenshots
-
-### Desktop (light mode)
-![Desktop light mode](screenshots/desktop-light.png)
-
-### Desktop (dark mode)
-![Desktop dark mode](screenshots/desktop-dark.png)
-
-### Mobile view
-![Mobile view](screenshots/mobile.png)
-
-### Products and cart toast
-![Products and add to cart](screenshots/products-cart.png)
-
-### Newsletter validation
-![Newsletter validation](screenshots/newsletter.png)
+The landing page is a front-end demonstration. The newsletter form validates the email but is not connected to a mailing service, and the cart counter does not process orders.

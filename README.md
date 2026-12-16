@@ -7,13 +7,13 @@
 | Task | Project | Folder | Status |
 |------|---------|--------|--------|
 | 1 | Static Portfolio Website | [task1-portfolio-website](task1-portfolio-website/) | ✅ Done |
-| 2 | Responsive E-commerce Landing Page (Prime Wears) | [task2-responsive-landing-page](task2-responsive-landing-page/) | 🟡 Built – images and screenshots pending |
+| 2 | Responsive E-commerce Landing Page (Prime Wears) | [task2-responsive-landing-page](task2-responsive-landing-page/) | ✅ Done |
 | 3 | React To-Do App | task3-react-todo-app | ⏳ Not started |
 | 4 | REST API (Node.js + Express) | task4-rest-api | ⏳ Not started |
 | 5 | Database Integration (PostgreSQL) | task5-database-integration | ⏳ Not started |
 | 6 | Full Stack User Management System | task6-user-management-system | ⏳ Not started |
 
-**Status key:** ✅ Done · 🟡 Built, finishing touches left · 🔜 Next · ⏳ Not started
+**Status key:** ✅ Done · 🟡 Built, review or finishing touches left · 🔜 Next · ⏳ Not started
 
 ## Progress
 
@@ -34,10 +34,6 @@ Done:
 - Add to Cart buttons with a live cart count saved in `localStorage` and a toast message
 - Category filter (All, Men, Women, Accessories), newsletter email validation and a light/dark theme toggle
 - Task README written
-
-Still to do:
-- Add the hero and product photos to `task2-responsive-landing-page/images/`
-- Add page screenshots to `task2-responsive-landing-page/screenshots/`
 
 ## Workflow
 
