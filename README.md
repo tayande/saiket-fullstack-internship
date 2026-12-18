@@ -8,7 +8,7 @@
 |------|---------|--------|--------|
 | 1 | Static Portfolio Website | [task1-portfolio-website](task1-portfolio-website/) | ✅ Done |
 | 2 | Responsive E-commerce Landing Page (Prime Wears) | [task2-responsive-landing-page](task2-responsive-landing-page/) | ✅ Done |
-| 3 | React To-Do App | task3-react-todo-app | ⏳ Not started |
+| 3 | React To-Do App | [task3-react-todo-app](task3-react-todo-app/) | 🟡 In review |
 | 4 | REST API (Node.js + Express) | task4-rest-api | ⏳ Not started |
 | 5 | Database Integration (PostgreSQL) | task5-database-integration | ⏳ Not started |
 | 6 | Full Stack User Management System | task6-user-management-system | ⏳ Not started |
@@ -26,14 +26,20 @@
 - Light/dark theme toggle remembered with `localStorage`
 - Task README with screenshots of the desktop, dark mode, mobile and form states
 
-### Task 2 – Responsive E-commerce Landing Page
+### Task 2 – Responsive E-commerce Landing Page ✅
 
-Done:
 - Landing page for **Prime Wears**, a fashion store, built with HTML, CSS, Bootstrap 5 and vanilla JavaScript
-- Hero banner, featured products grid with sale badges, trust signals, customer reviews, newsletter and footer
-- Add to Cart buttons with a live cart count saved in `localStorage` and a toast message
+- Hero, featured products with sale prices, shopping benefits, store story, customer reviews, newsletter and footer
+- Add-to-bag counter saved in `localStorage` with a toast message
 - Category filter (All, Men, Women, Accessories), newsletter email validation and a light/dark theme toggle
-- Task README written
+
+### Task 3 – React To-Do App
+
+- To-do app built with React 19 and Vite
+- Add, edit (save/cancel), complete and delete tasks; empty tasks are rejected
+- All / Active / Done filters, a tasks-left counter and Clear done
+- Tasks saved in `localStorage`
+- Split into components: `App`, `TodoForm`, `TodoFilters`, `TodoList`, `TodoItem`
 
 ## Workflow
 
