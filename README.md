@@ -8,8 +8,8 @@
 |------|---------|--------|--------|
 | 1 | Static Portfolio Website | [task1-portfolio-website](task1-portfolio-website/) | ✅ Done |
 | 2 | Responsive E-commerce Landing Page (Prime Wears) | [task2-responsive-landing-page](task2-responsive-landing-page/) | ✅ Done |
-| 3 | React To-Do App | [task3-react-todo-app](task3-react-todo-app/) | 🟡 In review |
-| 4 | REST API (Node.js + Express) | task4-rest-api | ⏳ Not started |
+| 3 | React To-Do App | [task3-react-todo-app](task3-react-todo-app/) | ✅ Done |
+| 4 | REST API (Node.js + Express) | [task4-rest-api](task4-rest-api/) | 🟡 In review |
 | 5 | Database Integration (PostgreSQL) | task5-database-integration | ⏳ Not started |
 | 6 | Full Stack User Management System | task6-user-management-system | ⏳ Not started |
 
@@ -33,13 +33,20 @@
 - Add-to-bag counter saved in `localStorage` with a toast message
 - Category filter (All, Men, Women, Accessories), newsletter email validation and a light/dark theme toggle
 
-### Task 3 – React To-Do App
+### Task 3 – React To-Do App ✅
 
 - To-do app built with React 19 and Vite
 - Add, edit (save/cancel), complete and delete tasks; empty tasks are rejected
 - All / Active / Done filters, a tasks-left counter and Clear done
 - Tasks saved in `localStorage`
 - Split into components: `App`, `TodoForm`, `TodoFilters`, `TodoList`, `TodoItem`
+
+### Task 4 – REST API (Node.js + Express)
+
+- REST API built with Node.js and Express 5
+- CRUD endpoints for users (name, email, age): `GET`, `POST`, `PUT`, `DELETE` on `/api/users`
+- Validation with clear error messages and status codes (400, 404, 409)
+- Postman collection with 8 requests and automatic tests
 
 ## Workflow
 
