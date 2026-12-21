@@ -1,0 +1,15 @@
+{
+  "name": "task4-rest-api",
+  "version": "1.0.0",
+  "description": "REST API with Node.js and Express: CRUD operations on users (name, email, age)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "author": "Terngu David Ayande",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
