@@ -1,0 +1,18 @@
+{
+  "name": "user-management-backend",
+  "version": "1.0.0",
+  "description": "Express + PostgreSQL API for the User Management System; also serves the React front end",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "db:setup": "node setup-db.js"
+  },
+  "author": "Terngu David Ayande",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
