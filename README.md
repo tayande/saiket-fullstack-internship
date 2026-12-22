@@ -11,7 +11,7 @@
 | 3 | React To-Do App | [task3-react-todo-app](task3-react-todo-app/) | ✅ Done |
 | 4 | REST API (Node.js + Express) | [task4-rest-api](task4-rest-api/) | ✅ Done |
 | 5 | Database Integration (PostgreSQL) | [task5-database-integration](task5-database-integration/) | ✅ Done |
-| 6 | Full Stack User Management System | [task6-user-management-system](task6-user-management-system/) | 🟡 In review |
+| 6 | Full Stack User Management System | [task6-user-management-system](task6-user-management-system/) | ✅ Done |
 
 **Status key:** ✅ Done · 🟡 Built, review or finishing touches left · 🔜 Next · ⏳ Not started
 
@@ -55,7 +55,7 @@
 - Every endpoint runs an SQL query (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) with safe placeholders
 - Data is kept after the server restarts; the database address is kept private in `.env`
 
-### Task 6 – Full Stack User Management System
+### Task 6 – Full Stack User Management System ✅
 
 - React front end connected to the Express + PostgreSQL API
 - Add, view, search, update and delete user profiles; the page shows live data from the database
