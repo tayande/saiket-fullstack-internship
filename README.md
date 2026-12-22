@@ -9,8 +9,8 @@
 | 1 | Static Portfolio Website | [task1-portfolio-website](task1-portfolio-website/) | ✅ Done |
 | 2 | Responsive E-commerce Landing Page (Prime Wears) | [task2-responsive-landing-page](task2-responsive-landing-page/) | ✅ Done |
 | 3 | React To-Do App | [task3-react-todo-app](task3-react-todo-app/) | ✅ Done |
-| 4 | REST API (Node.js + Express) | [task4-rest-api](task4-rest-api/) | 🟡 In review |
-| 5 | Database Integration (PostgreSQL) | task5-database-integration | ⏳ Not started |
+| 4 | REST API (Node.js + Express) | [task4-rest-api](task4-rest-api/) | ✅ Done |
+| 5 | Database Integration (PostgreSQL) | [task5-database-integration](task5-database-integration/) | 🟡 In review |
 | 6 | Full Stack User Management System | task6-user-management-system | ⏳ Not started |
 
 **Status key:** ✅ Done · 🟡 Built, review or finishing touches left · 🔜 Next · ⏳ Not started
@@ -41,12 +41,19 @@
 - Tasks saved in `localStorage`
 - Split into components: `App`, `TodoForm`, `TodoFilters`, `TodoList`, `TodoItem`
 
-### Task 4 – REST API (Node.js + Express)
+### Task 4 – REST API (Node.js + Express) ✅
 
 - REST API built with Node.js and Express 5
 - CRUD endpoints for users (name, email, age): `GET`, `POST`, `PUT`, `DELETE` on `/api/users`
 - Validation with clear error messages and status codes (400, 404, 409)
 - Postman collection with 8 requests and automatic tests
+
+### Task 5 – Database Integration (PostgreSQL)
+
+- The Task 4 API connected to a PostgreSQL database with the `pg` library
+- `users` table created by `schema.sql`, with a unique email rule and two sample users
+- Every endpoint runs an SQL query (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) with safe placeholders
+- Data is kept after the server restarts; the database address is kept private in `.env`
 
 ## Workflow
 
