@@ -10,8 +10,8 @@
 | 2 | Responsive E-commerce Landing Page (Prime Wears) | [task2-responsive-landing-page](task2-responsive-landing-page/) | ✅ Done |
 | 3 | React To-Do App | [task3-react-todo-app](task3-react-todo-app/) | ✅ Done |
 | 4 | REST API (Node.js + Express) | [task4-rest-api](task4-rest-api/) | ✅ Done |
-| 5 | Database Integration (PostgreSQL) | [task5-database-integration](task5-database-integration/) | 🟡 In review |
-| 6 | Full Stack User Management System | task6-user-management-system | ⏳ Not started |
+| 5 | Database Integration (PostgreSQL) | [task5-database-integration](task5-database-integration/) | ✅ Done |
+| 6 | Full Stack User Management System | [task6-user-management-system](task6-user-management-system/) | 🟡 In review |
 
 **Status key:** ✅ Done · 🟡 Built, review or finishing touches left · 🔜 Next · ⏳ Not started
 
@@ -48,12 +48,19 @@
 - Validation with clear error messages and status codes (400, 404, 409)
 - Postman collection with 8 requests and automatic tests
 
-### Task 5 – Database Integration (PostgreSQL)
+### Task 5 – Database Integration (PostgreSQL) ✅
 
 - The Task 4 API connected to a PostgreSQL database with the `pg` library
 - `users` table created by `schema.sql`, with a unique email rule and two sample users
 - Every endpoint runs an SQL query (`SELECT`, `INSERT`, `UPDATE`, `DELETE`) with safe placeholders
 - Data is kept after the server restarts; the database address is kept private in `.env`
+
+### Task 6 – Full Stack User Management System
+
+- React front end connected to the Express + PostgreSQL API
+- Add, view, search, update and delete user profiles; the page shows live data from the database
+- Validation in the browser and on the server, with clear success and error messages
+- `npm run setup` installs and builds everything; `npm start` serves the whole app on one address
 
 ## Workflow
 
